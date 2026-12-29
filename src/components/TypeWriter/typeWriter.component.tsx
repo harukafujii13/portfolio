@@ -1,12 +1,12 @@
-import { useTypewriter, Cursor } from 'react-simple-typewriter';
+import { useTypewriter, Cursor } from "react-simple-typewriter";
 
 const TypeWriter = () => {
   const [text] = useTypewriter({
     words: [
-      'a passionate developer.',
-      'constantly expanding my knowledge.',
-      'open to exchanging opinions.',
-      'good at cooping with stress.',
+      "turning ideas into real products.",
+      "making complex things simple.",
+      "solving problems with my team.",
+      "learning something new every day.",
     ],
     loop: false,
     typeSpeed: 100,
