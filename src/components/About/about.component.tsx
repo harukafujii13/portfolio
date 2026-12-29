@@ -1,5 +1,5 @@
-import React from 'react';
-import SectionTitle from '../SectionTitle/sectionTitle.component';
+import React from "react";
+import SectionTitle from "../SectionTitle/sectionTitle.component";
 
 function About() {
   return (
@@ -13,28 +13,28 @@ function About() {
       <div className="flex flex-col lgl:flex-row lgl:gap-16 mdl:gap-8 gap-8 lgl:mt-0 mt-4 flex-col-reverse items-center">
         <div className="w-full lgl:w-2/3 lgl:text-lg mdl:text-lg text-base text-primary-text font-medium flex flex-col font-inter tracking-wide p-2 lgl:p-0 ">
           <p>
-            I am a Full-Stack Web Developer specializing in
+            I&apos;m a full-stack developer based in Vancouver, Canada, working
+            mainly with{" "}
             <span className="text-primary-purple font-extrabold lgl:text-xl mdl:text-xl text-lg">
-              Typescript
+              TypeScript
             </span>
-            ,&nbsp;
+            ,{" "}
             <span className="text-primary-purple font-extrabold lgl:text-xl mdl:text-xl text-lg">
               React
             </span>
-            , and&nbsp;
+            ,{" "}
             <span className="text-primary-purple font-extrabold lgl:text-xl mdl:text-xl text-lg">
               Next.js
             </span>
+            , and{" "}
+            <span className="text-primary-purple font-extrabold lgl:text-xl mdl:text-xl text-lg">
+              Node.js
+            </span>
             .
           </p>
-          <p>
-            I am always on the lookout for opportunities to acquire new
-            knowledge and enhance my skill set. Passionate about clean and
-            efficient code, I prioritize creating solutions that can be easily
-            understood and integrated by my team members, thereby enhancing
-            overall productivity and project success. I firmly believe that my
-            dedication not only fuels my personal growth, but also significantly
-            contributes to a project&apos;s performance.
+          <p className="mt-4">
+            I like building simple, easy-to-use products and working closely
+            with my team.
           </p>
         </div>
         <div className="w-[320px] lgl:w-1/3 h-80 relative group flex justify-center items-center">
@@ -42,7 +42,7 @@ function About() {
             <div className="w-full h-full relative z-20 flex justify-center items-center">
               <img
                 className="rounded-lg h-full w-auto object-cover"
-                src={'/img/portfolio.svg'}
+                src={"/img/portfolio.svg"}
                 alt="portfolioImg"
               />
               <div className="hidden lgl:inline-block absolute w-full h-80 rounded-md top-0 left-0 group-hover:bg-transparent duration-300"></div>
