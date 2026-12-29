@@ -1,5 +1,5 @@
-import React from 'react';
-import SectionTitle from '../SectionTitle/sectionTitle.component';
+import React from "react";
+import SectionTitle from "../SectionTitle/sectionTitle.component";
 
 const Contact = () => {
   return (
@@ -15,9 +15,7 @@ const Contact = () => {
           Get In Touch
         </h2>
         <p className="max-w-[600px] text-center text-primary-text font-inter font-light xl:text-2xl lgl:text-xl mdl:text-base text-sm">
-          Interested in discussing a project or want to know more about my work?
-          Let&apos;s talk! I&apos;m always open to new opportunities and
-          collaborations.
+          I&apos;m open to new opportunities!
         </p>
         <a href="mailto:harukafujii.dev@gmail.com">
           <button

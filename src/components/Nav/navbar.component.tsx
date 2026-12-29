@@ -8,7 +8,7 @@ import { TbBrandGithub } from "react-icons/tb";
 import { SlSocialLinkedin } from "react-icons/sl";
 
 export default function Navbar() {
-  const ref = useRef<string | any>("");
+  const ref = useRef<HTMLDivElement>(null);
   const [showMenu, setShowMenu] = useState(false);
   const handleScroll = (e: React.MouseEvent<HTMLAnchorElement, MouseEvent>) => {
     e.preventDefault();
@@ -112,7 +112,7 @@ export default function Navbar() {
           </ul>
 
           <a
-            href="/img/haruka_fujii _resume.pdf"
+            href="/img/haruka_fujii_resume.pdf"
             target="_blank">
             <motion.button
               initial={{ opacity: 0 }}
@@ -133,7 +133,7 @@ export default function Navbar() {
         </div>
         {showMenu && (
           <div
-            ref={(node) => (ref.current = node)}
+            ref={ref}
             onClick={handleClick}
             className="absolute mdl:hidden top-0 right-0 w-full h-screen bg-black bg-opacity-50 flex flex-col items-end">
             <motion.div
@@ -228,7 +228,7 @@ export default function Navbar() {
                   </Link>
                 </ul>
                 <a
-                  href="/img/haruka_fujii _resume.pdf"
+                  href="/img/haruka_fujii_resume.pdf"
                   target="_blank">
                   <motion.button
                     initial={{ opacity: 0 }}
