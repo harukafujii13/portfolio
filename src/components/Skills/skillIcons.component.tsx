@@ -1,6 +1,5 @@
 import {
   SiHtml5,
-  SiCss3,
   SiJavascript,
   SiTypescript,
   SiReact,
@@ -17,12 +16,12 @@ import {
 } from 'react-icons/si';
 
 import { DiNodejsSmall, DiSass } from 'react-icons/di';
-import { FaGithub } from 'react-icons/fa';
+import { FaCss3Alt, FaGithub } from 'react-icons/fa';
 
 const icons = [
   { icon: <FaGithub />, name: 'Github' },
   { icon: <SiHtml5 />, name: 'HTML5' },
-  { icon: <SiCss3 />, name: 'CSS3' },
+  { icon: <FaCss3Alt />, name: 'CSS3' },
   { icon: <SiJavascript />, name: 'JavaScript' },
   { icon: <SiTypescript />, name: 'TypeScript' },
   { icon: <SiReact />, name: 'React' },

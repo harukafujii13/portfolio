@@ -1,4 +1,10 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {}
+const nextConfig = {
+  // `next dev` が AGENTS.md を自動生成しないようにする
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
+};
 
-module.exports = nextConfig
+module.exports = nextConfig;
