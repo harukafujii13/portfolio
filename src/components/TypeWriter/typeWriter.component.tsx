@@ -7,6 +7,7 @@ const TypeWriter = () => {
       "making complex things simple.",
       "solving problems with my team.",
       "learning something new every day.",
+      "hitting the gym.",
     ],
     loop: false,
     typeSpeed: 100,
