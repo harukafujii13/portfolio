@@ -146,22 +146,22 @@ const Works = () => {
               rel="noopener noreferrer">
               <img
                 className="w-full h-full object-cover rounded-md shadow-lg"
-                src={"/img/aurora.png"}
+                src={"/img/aurora.jpg"}
                 alt="work"
               />
             </a>
             <div className="w-full lg:w-1/2 flex flex-col lgl:gap-2 mdl:gap-3 gap-2">
               <p className="bg-primary-pink text-sm md:text-base p-2 md:p-6 rounded-md font-inter bg-opacity-70">
-                With this aurora forecast app, users can search for a specific
-                area and instantly see the current likelihood of witnessing the
-                aurora in that location.
+                Search for any place and see the current chance of an aurora
+                there, based on live forecast data from NOAA.
               </p>
               <ul className="text-xs md:text-sm font-inter tracking-wide flex flex-wrap gap-1 justify-start text-primary-text">
                 <li>#React</li>
-                <li>#RTK</li>
+                <li>#Redux Toolkit</li>
+                <li>#Tailwind CSS</li>
                 <li>#Mapbox</li>
-                <li>#API</li>
-                <li>#tailwind</li>
+                <li>#NOAA API</li>
+                <li>#Vite</li>
               </ul>
               <div className="text-2xl flex gap-4">
                 <a
